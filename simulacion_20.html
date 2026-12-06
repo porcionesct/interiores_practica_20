@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 20. Interruptor magnético. Simulación</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Instalaciones eléctricas interiores</h1>
+        <p>Práctica 20. Interruptor magnético. Simulación</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Práctica 20 (Interruptor magnético)</a></li>
+            <li><a href="rubrica_20.html">Rúbrica evaluación</a></li>
+            <li><a href="esquema_20.html">Esquema y montaje</a></li>
+            <li class="active"><a href="simulacion_20.html">Simulación</a></li>
+            <li><a href="presupuesto.html">Presupuesto</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+            <li><a href="prl.html">Seguridad y PRL</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <h2>20.- Interruptor magnético: simulación</h2>
+
+        <div class="section">
+            <h3 class="section-header">1. Prueba interactiva</h3>
+            <p>Desplaza el <strong>imán</strong> (o abre y cierra la puerta) y observa cuándo cambia el contacto. Cambia el <strong>tipo de contacto</strong> (NA / NC) para comparar. El contacto se cierra por debajo de 12 mm y se abre por encima de 16 mm (histéresis). No sustituye a la prueba en el taller.</p>
+            <div class="simboard">
+                <svg viewBox="0 0 440 200" role="img" aria-label="Modelo interactivo de interruptor magnético">
+                    <rect x="20" y="20" width="14" height="160" fill="#94a3b8"/>
+                    <text x="27" y="195" text-anchor="middle" fill="#e2e8f0" font-size="9">marco</text>
+                    <rect x="38" y="60" width="18" height="70" rx="3" fill="#f8fafc" stroke="#475569"/>
+                    <path id="lam1" d="M43 80 V95" stroke="#334e68" stroke-width="2"/>
+                    <path id="lam2" d="M51 110 V95" stroke="#334e68" stroke-width="2"/>
+                    <text x="47" y="145" text-anchor="middle" fill="#e2e8f0" font-size="9">reed</text>
+                    <g id="puerta">
+                      <rect id="hoja" x="64" y="20" width="12" height="160" fill="#a16207"/>
+                      <rect x="64" y="65" width="16" height="60" rx="3" fill="#dc2626"/>
+                      <text x="72" y="98" text-anchor="middle" fill="#fff" font-size="8" font-weight="700" transform="rotate(-90 72 98)">IMÁN</text>
+                    </g>
+                    <text id="dist" x="240" y="40" fill="#fde047" font-size="13" font-weight="700">0 mm</text>
+                    <path d="M240 160 H300" stroke="#fbbf24" stroke-width="3"/>
+                    <circle cx="300" cy="160" r="3" fill="#fbbf24"/><circle cx="330" cy="160" r="3" fill="#e2e8f0"/>
+                    <path id="cto" d="M300 160 L327 146" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+                    <text x="315" y="185" text-anchor="middle" fill="#e2e8f0" font-size="10" id="tipo">NA</text>
+                    <path id="ret" d="M330 160 H380 V120" stroke="#c4b5fd" stroke-width="3" fill="none"/>
+                    <circle id="halo" cx="380" cy="100" r="40" fill="#fde047" opacity="0"/>
+                    <circle id="lamp" cx="380" cy="100" r="18" fill="#334e68" stroke="#e2e8f0" stroke-width="2"/>
+                    <text x="380" y="105" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">L</text>
+                    <text x="230" y="164" text-anchor="end" fill="#fbbf24" font-size="10">F</text>
+                </svg>
+                <div id="simstate" style="font-weight:bold;margin:8px"></div>
+                <div id="simdet" style="font-size:0.9em;margin-bottom:8px;color:#d1e5ef;min-height:1.2em"></div>
+                <label style="color:#e2e8f0">Distancia del imán: <input type="range" id="d" min="0" max="60" value="0"></label><br>
+                <button id="bP">Abrir puerta</button>
+                <button id="bT">Contacto: NA</button>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">2. Observaciones en el taller</h3>
+            <ol>
+                <li>Sin tensión, conecta el polímetro al contacto y acerca el imán poco a poco: anota la distancia a la que se cierra.</li>
+                <li>Aléjalo y anota la distancia a la que se abre. Calcula la diferencia (histéresis).</li>
+                <li>Gira el imán o desalinéalo y observa cómo cambia la distancia de actuación.</li>
+                <li>Con tensión y autorización, comprueba el funcionamiento de la lámpara.</li>
+            </ol>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">3. Averías frecuentes</h3>
+            <table>
+                <thead><tr><th>Síntoma</th><th>Causa probable</th></tr></thead>
+                <tbody>
+                    <tr><td>Funciona al revés de lo esperado</td><td>Contacto de tipo contrario (NA en lugar de NC o viceversa).</td></tr>
+                    <tr><td>No cambia nunca</td><td>Imán demasiado lejos o desalineado, o contacto dañado.</td></tr>
+                    <tr><td>La lámpara parpadea al mover la puerta</td><td>Imán en el límite de la distancia de actuación; holgura en la puerta.</td></tr>
+                    <tr><td>El contacto queda pegado (siempre cerrado)</td><td>Intensidad superior a la admisible: el reed se ha soldado. Usar un relé.</td></tr>
+                    <tr><td>No enciende con el contacto cerrado</td><td>Retorno o neutro sin conectar en la lámpara, o lámpara fundida.</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">4. Guion recomendado para el vídeo</h3>
+            <ol>
+                <li>Presentación del reto y del interruptor magnético.</li>
+                <li>Canalización, fijación y alineación de contacto e imán.</li>
+                <li>Cableado del contacto y de la lámpara.</li>
+                <li>Verificación con el polímetro sin tensión y distancia de actuación.</li>
+                <li>Prueba autorizada y medidas.</li>
+            </ol>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 CFGM Instalaciones Eléctricas y Automáticas · Módulo 0235 Instalaciones eléctricas interiores</p>
+    </footer>
+<script>
+var tipo = 'NA', act = true, ON = 12, OFF = 16;
+function $(id){ return document.getElementById(id); }
+function draw(){
+  var d = parseInt($('d').value, 10);
+  if (act && d > OFF) act = false; else if (!act && d < ON) act = true;
+  var cerrado = tipo === 'NA' ? act : !act;
+  $('puerta').setAttribute('transform', 'translate(' + (d * 1.6) + ',0)');
+  $('dist').textContent = d + ' mm' + (act ? ' · reed accionado' : ' · reed en reposo');
+  $('lam1').setAttribute('d', act ? 'M43 80 V96' : 'M43 80 V92');
+  $('lam2').setAttribute('d', act ? 'M51 110 V94' : 'M51 110 V98');
+  ['lam1','lam2'].forEach(function(id){ $(id).setAttribute('stroke', act ? '#16a34a' : '#334e68'); });
+  $('cto').setAttribute('d', cerrado ? 'M300 160 L330 160' : 'M300 160 L327 146');
+  $('ret').setAttribute('stroke', cerrado ? '#fbbf24' : '#c4b5fd');
+  $('lamp').setAttribute('fill', cerrado ? '#fde047' : '#334e68');
+  $('halo').setAttribute('opacity', cerrado ? 0.5 : 0);
+  $('tipo').textContent = 'Contacto ' + tipo;
+  $('simstate').textContent = cerrado ? 'LÁMPARA ENCENDIDA' : 'LÁMPARA APAGADA';
+  $('simdet').textContent = 'Imán ' + (act ? 'próximo' : 'alejado') + ': contacto ' + tipo + ' ' + (cerrado ? 'cerrado.' : 'abierto.');
+  $('bP').textContent = d > 30 ? 'Cerrar puerta' : 'Abrir puerta';
+  $('bT').textContent = 'Contacto: ' + tipo;
+}
+$('d').addEventListener('input', draw);
+$('bT').addEventListener('click', function(){ tipo = tipo === 'NA' ? 'NC' : 'NA'; draw(); });
+$('bP').addEventListener('click', function(){
+  var obj = parseInt($('d').value, 10) > 30 ? 0 : 60, t = setInterval(function(){
+    var v = parseInt($('d').value, 10); v += obj > v ? 3 : -3; $('d').value = v; draw();
+    if ((obj === 60 && v >= 60) || (obj === 0 && v <= 0)) clearInterval(t);
+  }, 30);
+});
+draw();
+</script>
+    <button type="button" class="btn-imprimir" onclick="window.print()" aria-label="Imprimir esta página">&#128424; Imprimir</button>
+</body>
+</html>

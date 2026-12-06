@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 20. Interruptor magnético. Esquema y montaje</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Instalaciones eléctricas interiores</h1>
+        <p>Práctica 20. Interruptor magnético. Esquema y montaje</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Práctica 20 (Interruptor magnético)</a></li>
+            <li><a href="rubrica_20.html">Rúbrica evaluación</a></li>
+            <li class="active"><a href="esquema_20.html">Esquema y montaje</a></li>
+            <li><a href="simulacion_20.html">Simulación</a></li>
+            <li><a href="presupuesto.html">Presupuesto</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+            <li><a href="prl.html">Seguridad y PRL</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <h2>20.- Interruptor magnético: esquema y montaje</h2>
+
+        <div class="section">
+            <h3 class="section-header">1. Esquema eléctrico</h3>
+            <p>La fase pasa por el <strong>contacto magnético</strong> (en serie, como un interruptor) y llega a la <strong>lámpara L</strong>, que se cierra al <strong>neutro</strong>. El contacto cambia de estado cuando el <strong>imán</strong> se acerca o se aleja.</p>
+            <div class="automata-image">
+            <svg viewBox="0 0 420 230" style="width:100%;max-width:540px;background:#fff;border:1px solid #ccc;border-radius:6px" role="img" aria-label="Esquema de interruptor magnético con lámpara">
+                <circle cx="210" cy="40" r="20" fill="#fff" stroke="#607586" stroke-width="2"/>
+                <path d="M199 40 q5 -9 11 0 q5 9 11 0" fill="none" stroke="#607586" stroke-width="2"/>
+                <text x="210" y="80" text-anchor="middle" font-size="11" fill="#607586">230 V · 50 Hz</text>
+                <path d="M190 40 H60 V180 H150" fill="none" stroke="#d97706" stroke-width="4" stroke-linejoin="round"/>
+                <text x="176" y="30" font-size="12" font-weight="700" fill="#b45309">F</text>
+                <path d="M230 40 H360 V180 H300" fill="none" stroke="#0284c7" stroke-width="4" stroke-linejoin="round"/>
+                <text x="236" y="30" font-size="12" font-weight="700" fill="#0284c7">N</text>
+                <circle cx="150" cy="180" r="3.5" fill="#d97706"/><circle cx="190" cy="180" r="3.5" fill="#c2410c"/>
+                <path d="M150 180 L186 162" stroke="#d97706" stroke-width="3"/>
+                <path d="M168 171 V140" stroke="#607586" stroke-width="1.5" stroke-dasharray="4 3"/>
+                <path d="M168 140 L160 130 L168 120 L176 130 Z" fill="none" stroke="#6d28d9" stroke-width="2"/>
+                <path d="M160 110 H176 V100 H160" fill="none" stroke="#6d28d9" stroke-width="2"/>
+                <text x="190" y="128" font-size="10" fill="#6d28d9" font-weight="700">accionamiento magnético</text>
+                <text x="170" y="205" text-anchor="middle" font-size="11" fill="#6d28d9" font-weight="700">Contacto reed (NA)</text>
+                <path d="M190 180 H250" stroke="#c2410c" stroke-width="4"/>
+                <circle cx="268" cy="180" r="17" fill="#fff" stroke="#81540a" stroke-width="2"/><path d="M256 168 L280 192 M280 168 L256 192" stroke="#81540a" stroke-width="2"/>
+                <path d="M285 180 H300" stroke="#0284c7" stroke-width="4"/>
+                <text x="268" y="214" text-anchor="middle" font-size="12" font-weight="700" fill="#81540a">L</text>
+            </svg>
+            </div>
+            <div class="aviso">Representación didáctica basada en el esquema del plano. No se dibuja el conductor de protección, que debe llegar al punto de luz.</div>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">2. Plano de montaje en el tablero</h3>
+            <p><strong>Plano de ejecución de la práctica.</strong> Incluye el esquema eléctrico y el esquema de montaje: caja de registro con la regleta F · N · T, el punto de luz a la derecha y el interruptor magnético (contacto e imán) debajo, unidos con tubo corrugado. Haz clic sobre la imagen para ampliarla.</p>
+            <div class="automata-image">
+                <img id="myImg" class="plano-ancho" src="images_20/circuito_20.png" alt="Plano de montaje: interruptor magnético con punto de luz" style="cursor: pointer;">
+            </div>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">3. Distribución en el panel</h3>
+            <p>Según el plano: la <strong>caja de registro</strong> con la regleta F · N · T; el <strong>punto de luz</strong> a la derecha; y el <strong>contacto magnético</strong> debajo, con el <strong>imán</strong> enfrentado y paralelo a él (en una puerta real, el contacto va en el marco y el imán en la hoja).</p>
+            <table>
+                <thead><tr><th>Tramo</th><th>Conductores</th><th>Función</th></tr></thead>
+                <tbody>
+                    <tr><td>Caja de registro → contacto magnético (corrugado)</td><td><span style="display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;background:#d97706"></span>Fase · <span style="display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;background:#c2410c"></span>Retorno</td><td>El contacto abre o cierra la fase.</td></tr>
+                    <tr><td>Caja de registro → L (corrugado)</td><td><span style="display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;background:#c2410c"></span>Retorno · <span style="display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;background:#0284c7"></span>Neutro · <span style="display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;background:#16a34a"></span>Protección</td><td>Alimentan la lámpara.</td></tr>
+                </tbody>
+            </table>
+            <p style="font-size:0.9em;color:#666">Alinea el imán con la zona marcada del contacto. La distancia de actuación suele ser de pocos milímetros a 1–2 cm; las piezas metálicas cercanas pueden modificarla.</p>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">4. Funcionamiento</h3>
+            <table>
+                <thead><tr><th>Posición del imán</th><th>Contacto NA (plano)</th><th>Contacto NC</th></tr></thead>
+                <tbody>
+                    <tr><td>Cerca (puerta cerrada)</td><td>Cerrado · lámpara encendida</td><td>Abierto · lámpara apagada</td></tr>
+                    <tr><td>Lejos (puerta abierta)</td><td>Abierto · lámpara apagada</td><td>Cerrado · lámpara encendida</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">5. Verificación y medidas eléctricas</h3>
+            <p><strong>Verificación (sin tensión).</strong> Con el polímetro en resistencia:</p>
+            <ul>
+                <li>Contacto magnético: continuidad o «OL» según la posición del imán; anota la distancia a la que cambia.</li>
+                <li>Entre fase y neutro de la regleta: resistencia de la lámpara con el contacto cerrado; «OL» con el contacto abierto.</li>
+                <li>Continuidad del conductor de protección hasta el punto de luz.</li>
+                <li>En ninguna situación debe medirse 0 Ω entre fase y neutro.</li>
+            </ul>
+            <p><strong>Medidas eléctricas (con tensión, autorizadas por el docente):</strong></p>
+            <table>
+                <thead><tr><th>Medida</th><th>Cómo se realiza</th><th>Valor orientativo</th></tr></thead>
+                <tbody>
+                    <tr><td>Tensión de alimentación</td><td>Entre F y N de la regleta.</td><td>≈ 230 V</td></tr>
+                    <tr><td>Tensión en la lámpara</td><td>En bornes de la lámpara, contacto cerrado / abierto.</td><td>≈ 230 V / 0 V</td></tr>
+                    <tr><td>Intensidad</td><td>En serie o con pinza amperimétrica.</td><td>I = P / 230 (debe ser menor que la máxima del contacto)</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">6. Secuencia de montaje</h3>
+            <ol>
+                <li><strong>Interpretar:</strong> identifica el tipo de contacto y sus límites en la hoja técnica.</li>
+                <li><strong>Canalizar:</strong> fija la caja, el punto de luz, el contacto y el imán alineados; coloca el tubo corrugado.</li>
+                <li><strong>Montar sin tensión:</strong> fase al contacto; retorno a la lámpara; neutro y protección al punto de luz.</li>
+                <li><strong>Verificar:</strong> contacto con el imán próximo y alejado; distancia de actuación.</li>
+                <li><strong>Probar y medir:</strong> revisión del docente, puesta en tensión, prueba y medidas.</li>
+            </ol>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">7. Lista de comprobación del montaje</h3>
+            <div class="checklist">
+                <label><input type="checkbox"> He interpretado el esquema eléctrico y el de montaje antes de montar.</label>
+                <label><input type="checkbox"> He comprobado en la hoja técnica el tipo de contacto y su intensidad máxima.</label>
+                <label><input type="checkbox"> He fijado la caja de registro y el punto de luz con linealidad.</label>
+                <label><input type="checkbox"> He fijado el contacto y el imán alineados y a la distancia adecuada.</label>
+                <label><input type="checkbox"> He colocado el tubo corrugado y las grapas correctamente.</label>
+                <label><input type="checkbox"> He realizado el montaje con el circuito sin tensión.</label>
+                <label><input type="checkbox"> He conectado la fase de la regleta a un borne del contacto magnético.</label>
+                <label><input type="checkbox"> He conectado el otro borne (retorno) a la lámpara.</label>
+                <label><input type="checkbox"> He conectado el neutro y el conductor de protección al punto de luz.</label>
+                <label><input type="checkbox"> Ningún conductor queda sin aislante fuera de los bornes.</label>
+                <label><input type="checkbox"> He verificado con el polímetro el contacto con el imán próximo y alejado.</label>
+                <label><input type="checkbox"> He medido la distancia de actuación del contacto.</label>
+                <label><input type="checkbox"> He solicitado revisión docente antes de energizar.</label>
+                <label><input type="checkbox"> He comprobado el funcionamiento y registrado las medidas.</label>
+            </div>
+            <p id="checkcount" style="color:#666;font-size:0.9em">0 de 14 tareas completadas</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 CFGM Instalaciones Eléctricas y Automáticas · Módulo 0235 Instalaciones eléctricas interiores</p>
+    </footer>
+<div id="myModal" class="modal">
+  <span class="close">&times;</span>
+  <img class="modal-content" id="img01">
+  <div id="caption"></div>
+</div>
+<script>
+var modal = document.getElementById("myModal");
+var img = document.getElementById("myImg");
+var modalImg = document.getElementById("img01");
+var captionText = document.getElementById("caption");
+img.onclick = function(){ modal.style.display = "block"; modalImg.src = this.src; captionText.innerHTML = this.alt; }
+document.getElementsByClassName("close")[0].onclick = function(){ modal.style.display = "none"; }
+window.onclick = function(event){ if (event.target == modal) { modal.style.display = "none"; } }
+var checks = document.querySelectorAll('.checklist input');
+checks.forEach(function(c){
+  c.addEventListener('change', function(){
+    var n = document.querySelectorAll('.checklist input:checked').length;
+    document.getElementById('checkcount').textContent = n + ' de ' + checks.length + ' tareas completadas';
+  });
+});
+</script>
+    <button type="button" class="btn-imprimir" onclick="window.print()" aria-label="Imprimir esta página">&#128424; Imprimir</button>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 20. Interruptor magnético. Descripción</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Instalaciones eléctricas interiores</h1>
+        <p>Práctica 20. Interruptor magnético. Descripción</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li class="active"><a href="index.html">Práctica 20 (Interruptor magnético)</a></li>
+            <li><a href="rubrica_20.html">Rúbrica evaluación</a></li>
+            <li><a href="esquema_20.html">Esquema y montaje</a></li>
+            <li><a href="simulacion_20.html">Simulación</a></li>
+            <li><a href="presupuesto.html">Presupuesto</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+            <li><a href="prl.html">Seguridad y PRL</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <h2>20.- Encendido de un punto de luz mediante interruptor magnético (contacto reed e imán)</h2>
+
+        <div class="section">
+            <h3 class="section-header">1. Descripción de la práctica</h3>
+            <p>En un armario, un trastero o una puerta se desea que un <strong>punto de luz (L)</strong> se gobierne <strong>automáticamente</strong> según la posición de la puerta, sin que el usuario accione ningún mecanismo. Para ello se instala un <strong>interruptor magnético</strong>, formado por un <strong>contacto reed</strong> (fijo, en el marco) y un <strong>imán</strong> (en la hoja de la puerta).
+Como técnico/a en formación, deberás interpretar el plano, ejecutar la canalización, cablear el contacto magnético y la lámpara, verificar el circuito, realizar las medidas eléctricas y comprobar su funcionamiento.</p>
+
+            <h3 class="section-header">2. Requisitos funcionales</h3>
+            <p><strong>2.1.- Alimentación:</strong> El circuito se alimenta a 230 V / 50 Hz desde la regleta de la caja de registro (F, N, T).</p>
+            <p><strong>2.2.- Interruptor magnético:</strong> Su contacto se conecta <strong>en serie con la fase</strong>, igual que un interruptor unipolar. Cambia de estado cuando el <strong>imán</strong> se acerca o se aleja del contacto.</p>
+            <p><strong>2.3.- Lámpara:</strong> Se conecta entre el retorno del contacto y el <strong>neutro</strong>.</p>
+            <p><strong>2.4.- Funcionamiento:</strong> En el esquema del plano el contacto se representa <strong>normalmente abierto (NA)</strong> con accionamiento magnético: se cierra al acercar el imán y la lámpara se enciende. Con un contacto <strong>normalmente cerrado (NC)</strong> ocurriría lo contrario: la lámpara se enciende al <strong>separar</strong> el imán (luz de armario que se enciende al abrir la puerta).</p>
+            <div class="aviso">Comprueba en la hoja técnica del contacto magnético su tipo (NA o NC, definido sin imán o con imán presente), la <strong>tensión</strong> y la <strong>intensidad máximas</strong> que admite y la <strong>distancia de actuación</strong>. Muchos contactos reed solo admiten corrientes pequeñas.</div>
+
+            <h3 class="section-header">3. Material suministrado / recursos</h3>
+            <ul>
+                <li>Panel didáctico de montaje.</li>
+                <li>1 caja de registro con regleta (F, N, T).</li>
+                <li>1 interruptor magnético de superficie: contacto reed e imán.</li>
+                <li>1 caja de registro con portalámparas y lámpara (L).</li>
+                <li>Tubo corrugado de 16 mm y grapas.</li>
+                <li>Conductores H07V-K de 1,5 mm² en colores normalizados.</li>
+                <li>Herramientas aisladas, pelacables, polímetro, regla para medir la distancia de actuación.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">4. Justificación</h3>
+            <p>Los contactos magnéticos se emplean en luces de armarios y despensas, detección de puertas y ventanas abiertas (alarmas, climatización) y finales de carrera sin contacto mecánico. Esta práctica permite comprender:</p>
+            <ul class="list-indented">
+                <li>El funcionamiento de un <strong>contacto reed</strong> accionado por campo magnético.</li>
+                <li>La diferencia entre contactos <strong>NA</strong> y <strong>NC</strong> y cómo condiciona el funcionamiento.</li>
+                <li>La importancia de la <strong>alineación</strong> y la <strong>distancia</strong> entre imán y contacto.</li>
+                <li>La comprobación de los límites eléctricos de un componente antes de conectarlo a 230 V.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">5. Contexto</h3>
+            <table>
+                <thead><tr><th>Aspecto</th><th>Detalle</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>Público Objetivo</strong></td><td>1.º CFGM Instalaciones Eléctricas y Automáticas.</td></tr>
+                    <tr><td><strong>Módulo Profesional</strong></td><td>0235. Instalaciones eléctricas interiores.</td></tr>
+                    <tr><td><strong>Duración Estimada</strong></td><td>4–6 horas (teoría + montaje + verificación y medidas).</td></tr>
+                    <tr><td><strong>Espacio y Recursos</strong></td><td>Aula-taller con paneles de montaje, contactos magnéticos y polímetros.</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">6. Resultado de Aprendizaje y Criterios de Evaluación</h3>
+            <p><strong>RA1.</strong> Monta la instalación eléctrica de un local de vivienda, analizando el funcionamiento de sus elementos y aplicando la normativa.</p>
+            <table>
+                <thead><tr><th>Código</th><th>Criterio de Evaluación (CE)</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>CE 1.1</strong></td><td>Realiza las medidas eléctricas del circuito (resistencia, tensión e intensidad).</td></tr>
+                    <tr><td><strong>CE 1.4</strong></td><td>Monta los circuitos y comprueba su correcto funcionamiento.</td></tr>
+                    <tr><td><strong>CE 1.5</strong></td><td>Ejecuta las canalizaciones, cajas de registro y cajas de mecanismos con calidad.</td></tr>
+                    <tr><td><strong>CE 1.9</strong></td><td>Verifica el circuito midiendo la resistencia al accionar los mecanismos (abierto y cerrado).</td></tr>
+                </tbody>
+            </table>
+            <p>Referencia curricular: <a href="https://www.juntadeandalucia.es/boja/2009/164/1" target="_blank" rel="noopener noreferrer">Orden de 7 de julio de 2009 (BOJA) ↗</a>. Adaptar a la programación del departamento y a la normativa vigente.</p>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">7. Metodología y Métodos de Enseñanza</h3>
+            <p><strong>Metodología:</strong> Activa, práctica y competencial, basada en Aprendizaje Basado en Retos: interpretar, montar, verificar y medir.</p>
+            <ul class="list-indented">
+                <li>Demostración guiada: comprobación del contacto reed con el polímetro acercando y alejando el imán.</li>
+                <li>Trabajo manipulativo (canalización, fijación y alineación de imán y contacto, cableado).</li>
+                <li>Simulación interactiva de la distancia de actuación y del tipo de contacto.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">8. Actividades de Aprendizaje</h3>
+            <table>
+                <thead><tr><th>Fase</th><th>Actividad</th><th>CE</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>Teoría</strong> (45 min)</td><td>Contacto reed, imán, contactos NA y NC, distancia de actuación, aplicaciones. Lectura del esquema eléctrico y de montaje.</td><td>CE 1.4</td></tr>
+                    <tr><td><strong>Canalización</strong> (45 min)</td><td>Caja de registro, punto de luz y fijación del contacto y del imán alineados; tubo corrugado.</td><td>CE 1.5</td></tr>
+                    <tr><td><strong>Cableado y conexión</strong> (60 min)</td><td>Conexión del contacto magnético y de la lámpara <strong>sin tensión</strong>.</td><td>CE 1.4</td></tr>
+                    <tr><td><strong>Verificación</strong> (45 min)</td><td>Resistencia del contacto con el imán próximo y alejado; distancia de actuación.</td><td>CE 1.9</td></tr>
+                    <tr><td><strong>Prueba y medidas</strong> (45 min)</td><td>Revisión del docente, puesta en tensión autorizada, prueba de funcionamiento, medidas de tensión e intensidad.</td><td>CE 1.1, 1.4</td></tr>
+                    <tr><td><strong>Final</strong> (30 min)</td><td>Registro de medidas y grabación del vídeo del montaje.</td><td>CE 1.1, 1.4</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">9. Agrupamientos</h3>
+            <ul class="list-indented">
+                <li><strong>Individual:</strong> Hoja de registro de medidas.</li>
+                <li><strong>Parejas:</strong> Montaje físico (fomenta la cooperación y la revisión mutua).</li>
+                <li><strong>Gran Grupo:</strong> Aplicaciones de los contactos magnéticos (armarios, alarmas, ventanas y climatización).</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">10. Atención a la Diversidad e Inclusión</h3>
+            <ul class="list-indented">
+                <li>Uso de <strong>material visual ampliado</strong> y esquemas en colores.</li>
+                <li>Uso de la <strong>simulación interactiva</strong> para el alumnado con dificultades motrices.</li>
+                <li><strong>Andamiaje progresivo</strong>:
+                    <ul>
+                        <li>Nivel Básico: Montaje y prueba de funcionamiento.</li>
+                        <li>Nivel Avanzado: Medir la distancia de cierre y de apertura del contacto y explicar la diferencia; proponer el circuito con un relé cuando la carga supera la intensidad admisible del reed.</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">11. Evaluación</h3>
+            <h4>Criterios de Evaluación:</h4>
+            <ol>
+                <li>Funcionamiento del circuito (CE 1.4).</li>
+                <li>Calidad de las canalizaciones (CE 1.5).</li>
+                <li>Verificación del circuito con el polímetro (CE 1.9).</li>
+                <li>Medidas eléctricas: resistencia, tensión e intensidad (CE 1.1).</li>
+            </ol>
+            <h4>Instrumentos / Técnicas:</h4>
+            <ul class="list-indented">
+                <li>Rúbrica de desempeño práctico.</li>
+                <li>Lista de cotejo (checklist) para el montaje.</li>
+                <li>Hoja de registro de medidas.</li>
+                <li>Observación directa del trabajo en el taller.</li>
+                <li>Autoevaluación: ¿qué tipo de contacto (NA o NC) necesita la luz de un armario que se enciende al abrir la puerta?</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">12. Recursos y Materiales</h3>
+            <ul class="list-indented">
+                <li><strong>Hardware:</strong> Panel didáctico, caja de registro con regleta, interruptor magnético (contacto e imán), punto de luz, tubo corrugado, conductores H07V-K 1,5 mm², polímetro.</li>
+                <li><strong>Software:</strong> Simulación interactiva de la práctica.</li>
+                <li><strong>Documentación:</strong> Esquema eléctrico y de montaje, hoja técnica del contacto magnético, REBT, ITC-BT-19, ITC-BT-21 e ITC-BT-25.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">13. Seguridad y Normativa</h3>
+            <ul class="list-indented">
+                <li>Montaje, modificaciones y medidas de resistencia <strong>siempre sin tensión</strong>.</li>
+                <li>Aplicación de las <strong>cinco reglas de oro</strong> antes de cualquier manipulación.</li>
+                <li>Prohibido energizar el panel sin la <strong>revisión del docente</strong>.</li>
+                <li>Verificar que el contacto magnético admite <strong>230 V</strong> y la <strong>intensidad de la lámpara</strong>; si no, debe gobernar un relé y no la lámpara directamente.</li>
+                <li>El contacto lleva <strong>fase</strong>: no dejar bornes accesibles. Al mover el imán con el circuito en tensión, hacerlo sin tocar el contacto.</li>
+                <li>Normativa: REBT, ITC-BT-19 (colores), ITC-BT-21 (tubos) e ITC-BT-25 (circuitos de vivienda).</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">14. Entregables</h3>
+            <h4>Obligatorio</h4>
+            <ul class="list-indented">
+                <li>Realiza el <strong>vídeo del montaje</strong> en el taller (3–5 min), mostrando el encendido y apagado al acercar y alejar el imán.</li>
+                <li>Entrega la <strong>hoja de registro de medidas</strong> (incluida la distancia de actuación).</li>
+            </ul>
+            <h4>Mejora del circuito (trabajo adicional)</h4>
+            <ol>
+                <li>Dibujar el circuito con un <strong>relé</strong> gobernado por el contacto magnético para alimentar una carga de mayor potencia.</li>
+            </ol>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 CFGM Instalaciones Eléctricas y Automáticas · Módulo 0235 Instalaciones eléctricas interiores</p>
+    </footer>
+
+    <button type="button" class="btn-imprimir" onclick="window.print()" aria-label="Imprimir esta página">&#128424; Imprimir</button>
+</body>
+</html>
